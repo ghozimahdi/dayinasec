@@ -23,7 +23,7 @@ We rely on this data to provide the purchase you made (performance of a contract
 ## Usage and crash reports
 Reports are sent through Google Firebase (Analytics, Crashlytics and In-App Messaging).
 
-- In the UK, Switzerland and the European Economic Area they are off until you agree. We rely on your consent. You can withdraw it at any time: Settings > Delete everything clears your answer and stops the reports, and so does removing the app. Write to us if you want reports already sent to be deleted.
+- In the UK, Switzerland and the European Economic Area they are off until you agree. We rely on your consent. You can withdraw it at any time in Settings > Privacy and terms. Write to us if you want reports already sent to be deleted.
 - Elsewhere they are on. We rely on our legitimate interest in keeping the app working and improving it.
 
 What is sent: which screens are opened and which buttons are tapped; counts and settings, such as that a two-second clip was saved with the Warm filter or that a film of 30 clips was made; whether you use Pro; app language and version; device model and system version; approximate location (country or region) that Google derives from the IP address; a random installation ID; and technical details of crashes. The same connection is used to show messages from us inside the app, such as an offer for Pro.
